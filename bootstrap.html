@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>4. Bootstrap Framework | CET138 ePortfolio</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg site-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">CET138 ePortfolio</a>
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="full-stack.html">Full Stack</a></li><li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li><li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li><li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li><li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li><li class="nav-item"><a class="nav-link" href="index.html#contact">Contact Me</a></li></ul></div>
+  </div>
+</nav>
+<header class="page-header"><div class="container">
+  <h1>4. Bootstrap Framework</h1>
+  <p>A toolkit of ready-made CSS and JavaScript for building responsive sites quickly.</p>
+</div></header>
+
+<main class="container">
+  <h2 class="section-title">In simple words</h2>
+  <p>Writing every style from scratch takes a long time. <strong>Bootstrap</strong> is a free framework that already contains well-tested styles and components. I add it to a page, then use its <strong>class names</strong> on my HTML elements. This whole portfolio uses Bootstrap 5.3 (the files are stored in the <code>vendor</code> folder so it works offline).</p>
+
+  <h2 class="section-title mt-4">Key concepts I have learned</h2>
+  <h3 class="h5">1. The 12-column responsive grid</h3>
+  <pre class="code"><code>&lt;div class="container"&gt;
+  &lt;div class="row"&gt;
+    &lt;div class="col-12 col-md-6 col-lg-4"&gt;Box A&lt;/div&gt;
+    &lt;div class="col-12 col-md-6 col-lg-4"&gt;Box B&lt;/div&gt;
+    &lt;div class="col-12 col-md-12 col-lg-4"&gt;Box C&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+  <div class="explain-box"><h4>Explanation</h4>
+    <p class="mb-0">A row is split into 12 units. <code>col-12</code> = full width on phones, <code>col-md-6</code> = half width from tablet size, <code>col-lg-4</code> = one third from desktop size. So the three boxes stack on phones, and sit in a row on large screens.</p></div>
+
+  <h3 class="h5 mt-4">2. Components</h3>
+  <pre class="code"><code>&lt;button class="btn btn-primary"&gt;Click me&lt;/button&gt;
+&lt;div class="alert alert-success"&gt;Saved!&lt;/div&gt;
+&lt;div class="card"&gt;
+  &lt;div class="card-body"&gt;
+    &lt;h5 class="card-title"&gt;Title&lt;/h5&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+  <div class="explain-box"><h4>Explanation</h4>
+    <p class="mb-0">Adding <code>btn btn-primary</code> turns a plain button into a styled blue button. <code>alert</code> and <code>card</code> create message and content boxes. No custom CSS was written.</p></div>
+
+  <h3 class="h5 mt-4">3. Utility classes</h3>
+  <p>Small classes for quick adjustments: <code>mt-3</code> (margin top), <code>p-4</code> (padding), <code>text-center</code>, <code>d-flex</code>, <code>bg-light</code>, <code>rounded</code>, <code>shadow</code>, <code>d-none d-md-block</code> (hide on phones).</p>
+
+  <h3 class="h5 mt-4">4. JavaScript components</h3>
+  <p>Modals (pop-ups), carousels (slideshows), accordions, tooltips, toasts and collapsible menus work through <code>data-bs-*</code> attributes, with the Bootstrap JavaScript bundle doing the work.</p>
+  <pre class="code"><code>&lt;button data-bs-toggle="modal" data-bs-target="#myModal"&gt;Open&lt;/button&gt;</code></pre>
+  <div class="explain-box"><h4>Explanation</h4>
+    <p class="mb-0"><code>data-bs-toggle="modal"</code> tells Bootstrap this button opens a modal, and <code>data-bs-target</code> says which one (the element with <code>id="myModal"</code>).</p></div>
+
+  <h2 class="section-title mt-4">Demonstration</h2>
+  <div class="demo-link-box">
+    <p class="mb-2"><strong>Practical example: Bootstrap Component Gallery</strong></p>
+    <a class="btn btn-accent btn-lg" href="demos/bootstrap-demo.html">View practical example</a>
+  </div>
+  <div class="explain-box"><h4>How the demo works</h4>
+    <p class="mb-0">The demo uses almost entirely Bootstrap classes (very little custom styling) to show: a responsive grid that re-flows when you resize the window, buttons, badges, cards, alerts, a form with validation styling, an accordion, a carousel, a modal pop-up, a toast notification, a tooltip and a progress bar. Resize the window or use your browser's phone-view mode to watch the grid change.</p></div>
+</main>
+
+<footer><div class="container text-center">
+  <p class="mb-1">Utsav Dhakal &middot; Full Stack Developer &copy; <span id="year">2026</span></p>
+  <p class="mb-0 small"><a href="index.html">Back to portfolio</a></p>
+</div></footer>
+<script src="vendor/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

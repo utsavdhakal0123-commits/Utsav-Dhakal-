@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3. CSS | CET138 ePortfolio</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg site-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">CET138 ePortfolio</a>
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="full-stack.html">Full Stack</a></li><li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li><li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li><li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li><li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li><li class="nav-item"><a class="nav-link" href="index.html#contact">Contact Me</a></li></ul></div>
+  </div>
+</nav>
+<header class="page-header"><div class="container">
+  <h1>3. CSS</h1>
+  <p>Cascading Style Sheets: how web pages look.</p>
+</div></header>
+
+<main class="container">
+  <h2 class="section-title">In simple words</h2>
+  <p>If HTML is the skeleton, CSS is the clothing and decoration. A CSS rule has a <strong>selector</strong> (what to style) and <strong>declarations</strong> (how to style it):</p>
+  <pre class="code"><code>h1 {
+  color: navy;          /* text colour */
+  font-size: 2rem;      /* size */
+  text-align: center;   /* alignment */
+}</code></pre>
+  <div class="explain-box"><h4>Explanation</h4>
+    <p class="mb-0"><code>h1</code> is the selector: every first-level heading. Inside the curly braces each line is a <em>property</em>, a colon, and a <em>value</em>, ending with a semicolon.</p></div>
+
+  <h2 class="section-title mt-4">Key concepts I have learned</h2>
+  <div class="row g-4">
+    <div class="col-md-6"><div class="explain-box h-100"><h4>Selectors &amp; the cascade</h4>
+      <p class="mb-0">Select by tag (<code>p</code>), class (<code>.card</code>), id (<code>#menu</code>) or state (<code>a:hover</code>). When rules clash, the more specific one wins, and later rules beat earlier ones: that is the "cascade".</p></div></div>
+    <div class="col-md-6"><div class="explain-box h-100"><h4>The box model</h4>
+      <p class="mb-0">Every element is a box: <strong>content</strong>, then <strong>padding</strong> (inside space), <strong>border</strong>, then <strong>margin</strong> (outside space).</p></div></div>
+    <div class="col-md-6"><div class="explain-box h-100"><h4>Flexbox</h4>
+      <p class="mb-0"><code>display: flex</code> arranges items in a row or column and lets me align and distribute them with <code>justify-content</code> and <code>align-items</code>.</p></div></div>
+    <div class="col-md-6"><div class="explain-box h-100"><h4>Grid</h4>
+      <p class="mb-0"><code>display: grid</code> makes two-dimensional layouts with rows and columns, e.g. <code>grid-template-columns: repeat(3, 1fr)</code>.</p></div></div>
+    <div class="col-md-6"><div class="explain-box h-100"><h4>Transitions &amp; animation</h4>
+      <p class="mb-0"><code>transition</code> smoothly changes a property (hover effects). <code>@keyframes</code> defines multi-step animations.</p></div></div>
+    <div class="col-md-6"><div class="explain-box h-100"><h4>Responsive design</h4>
+      <p class="mb-0"><code>@media (max-width: 600px) { ... }</code> applies rules only on small screens so the layout adapts to phones.</p></div></div>
+  </div>
+
+  <h2 class="section-title mt-4">Example: responsive media query</h2>
+  <pre class="code"><code>.columns { display: flex; gap: 1rem; }
+
+@media (max-width: 600px) {
+  .columns { flex-direction: column; }
+}</code></pre>
+  <div class="explain-box"><h4>Explanation</h4>
+    <p class="mb-0">On wide screens the columns sit side by side. When the screen is 600 pixels or narrower, the direction switches to a vertical stack so text stays readable on a phone.</p></div>
+
+  <h2 class="section-title mt-4">Demonstration</h2>
+  <div class="demo-link-box">
+    <p class="mb-2"><strong>Practical example: CSS Playground</strong></p>
+    <a class="btn btn-accent btn-lg" href="demos/css-demo.html">View practical example</a>
+  </div>
+  <div class="explain-box"><h4>How the demo works</h4>
+    <p class="mb-0">The demo has interactive panels: (1) a <strong>box model</strong> box whose padding, border, margin and corner radius change with sliders, (2) a <strong>Flexbox</strong> playground with drop-downs for direction, justify and align, (3) a <strong>Grid</strong> layout where you choose the number of columns, (4) a <strong>hover transition</strong> card, and (5) a <strong>keyframe animation</strong> you can start and stop. Each panel shows the exact CSS being applied, updating live as you change the controls.</p></div>
+</main>
+
+<footer><div class="container text-center">
+  <p class="mb-1">Utsav Dhakal &middot; Full Stack Developer &copy; <span id="year">2026</span></p>
+  <p class="mb-0 small"><a href="index.html">Back to portfolio</a></p>
+</div></footer>
+<script src="vendor/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

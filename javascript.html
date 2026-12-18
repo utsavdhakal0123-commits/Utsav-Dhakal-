@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>5. JavaScript | CET138 ePortfolio</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg site-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">CET138 ePortfolio</a>
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="full-stack.html">Full Stack</a></li><li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li><li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li><li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li><li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li><li class="nav-item"><a class="nav-link" href="index.html#contact">Contact Me</a></li></ul></div>
+  </div>
+</nav>
+<header class="page-header"><div class="container">
+  <h1>5. JavaScript</h1>
+  <p>The programming language that makes web pages interactive.</p>
+</div></header>
+
+<main class="container">
+  <h2 class="section-title">In simple words</h2>
+  <p>HTML gives structure and CSS gives style, but neither can <em>react</em>. JavaScript can: it responds to clicks, changes the page, remembers information, does calculations and talks to servers. It runs inside the browser.</p>
+
+  <h2 class="section-title mt-4">Key concepts I have learned</h2>
+  <h3 class="h5">Variables, data types and operators</h3>
+  <pre class="code"><code>let name = "Sam";        // text (string)
+const age = 21;          // number
+let isStudent = true;    // true/false (boolean)
+let total = age + 4;     // arithmetic</code></pre>
+  <div class="explain-box"><h4>Explanation</h4>
+    <p class="mb-0"><code>let</code> creates a variable that can change; <code>const</code> creates one that cannot be reassigned. Variables are named boxes that hold values.</p></div>
+
+  <h3 class="h5 mt-4">Functions</h3>
+  <pre class="code"><code>function greet(person) {
+  return "Hello, " + person + "!";
+}
+console.log(greet("Sam"));   // Hello, Sam!</code></pre>
+  <div class="explain-box"><h4>Explanation</h4>
+    <p class="mb-0">A function is a reusable block of instructions. <code>person</code> is an input (parameter) and <code>return</code> gives back the result.</p></div>
+
+  <h3 class="h5 mt-4">Conditions and loops</h3>
+  <pre class="code"><code>for (let i = 1; i &lt;= 3; i++) {
+  if (i % 2 === 0) { console.log(i + " is even"); }
+  else { console.log(i + " is odd"); }
+}</code></pre>
+  <div class="explain-box"><h4>Explanation</h4>
+    <p class="mb-0"><code>for</code> repeats code. <code>if / else</code> chooses between two paths. <code>%</code> gives the remainder, so <code>i % 2 === 0</code> tests for an even number.</p></div>
+
+  <h3 class="h5 mt-4">Arrays and objects</h3>
+  <pre class="code"><code>const fruits = ["apple", "banana"];
+fruits.push("cherry");                 // add to the list
+const student = { name: "Sam", year: 3 };
+console.log(student.name);              // Sam</code></pre>
+
+  <h3 class="h5 mt-4">The DOM and events</h3>
+  <pre class="code"><code>const button = document.getElementById("hello");
+button.addEventListener("click", function () {
+  document.getElementById("message").textContent = "You clicked me!";
+});</code></pre>
+  <div class="explain-box"><h4>Explanation</h4>
+    <p class="mb-0">The <strong>DOM</strong> (Document Object Model) is the page represented as objects JavaScript can change. <code>getElementById</code> finds an element, <code>addEventListener</code> waits for an event such as a click, and <code>textContent</code> changes the text shown.</p></div>
+
+  <h3 class="h5 mt-4">Storing data in the browser</h3>
+  <p><code>localStorage.setItem("key", "value")</code> saves small pieces of data that remain after the page is closed. The to-do list in my demo uses this.</p>
+
+  <h2 class="section-title mt-4">Demonstration</h2>
+  <div class="demo-link-box">
+    <p class="mb-2"><strong>Practical example: JavaScript Mini Apps</strong></p>
+    <a class="btn btn-accent btn-lg" href="demos/javascript-demo.html">View practical example</a>
+  </div>
+  <div class="explain-box"><h4>How the demo works</h4>
+    <p class="mb-0">Six working mini applications: a <strong>click counter</strong> (variables and events), a <strong>to-do list</strong> (arrays, loops, DOM creation, localStorage), a <strong>calculator</strong> (functions and conditions), a <strong>number guessing game</strong> (random numbers and logic), a <strong>text tools</strong> panel (string methods) and a <strong>live clock</strong> (timers). The code for each is in <code>js/javascript-demo.js</code> with comments.</p></div>
+</main>
+
+<footer><div class="container text-center">
+  <p class="mb-1">Utsav Dhakal &middot; Full Stack Developer &copy; <span id="year">2026</span></p>
+  <p class="mb-0 small"><a href="index.html">Back to portfolio</a></p>
+</div></footer>
+<script src="vendor/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

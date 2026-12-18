@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1. What is Full Stack Development? | CET138 ePortfolio</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg site-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">CET138 ePortfolio</a>
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="full-stack.html">Full Stack</a></li><li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li><li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li><li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li><li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li><li class="nav-item"><a class="nav-link" href="index.html#contact">Contact Me</a></li></ul></div>
+  </div>
+</nav>
+<header class="page-header"><div class="container">
+  <h1>1. What is Full Stack Development?</h1>
+  <p>Understanding the whole journey of a web application, from the button you click to the data that is stored.</p>
+</div></header>
+
+<main class="container">
+  <h2 class="section-title">In simple words</h2>
+  <p>A <strong>stack</strong> is the set of technologies layered on top of each other to make a web application work. A <strong>full stack developer</strong> can work on every layer: what the user sees, the logic running on a server, and the database where information is kept.</p>
+  <p>Think of a restaurant. The <em>dining room</em> (menu, tables, decoration) is the <strong>front end</strong>. The <em>kitchen</em> that prepares your order is the <strong>back end</strong>. The <em>store room</em> holding ingredients is the <strong>database</strong>. A full stack developer understands all three and how the waiter (the <strong>HTTP request</strong>) carries messages between them.</p>
+
+  <div class="row g-4 my-3">
+    <div class="col-md-4"><div class="card topic-card"><div class="card-body">
+      <h3 class="h5">Front end (client side)</h3>
+      <p>Everything that runs in the user's browser.</p>
+      <ul class="mb-0"><li><strong>HTML</strong> &ndash; structure</li><li><strong>CSS</strong> &ndash; appearance</li><li><strong>JavaScript</strong> &ndash; behaviour</li><li>Frameworks such as Bootstrap, React</li></ul>
+    </div></div></div>
+    <div class="col-md-4"><div class="card topic-card"><div class="card-body">
+      <h3 class="h5">Back end (server side)</h3>
+      <p>Code on a server that receives requests, applies rules and sends responses.</p>
+      <ul class="mb-0"><li>Languages: Node.js, Python, PHP, Java, C#</li><li>Handles login, validation, security</li><li>Offers an <strong>API</strong> to the front end</li></ul>
+    </div></div></div>
+    <div class="col-md-4"><div class="card topic-card"><div class="card-body">
+      <h3 class="h5">Database</h3>
+      <p>Organised, permanent storage of data.</p>
+      <ul class="mb-0"><li>SQL: MySQL, PostgreSQL</li><li>NoSQL: MongoDB</li><li>Create, Read, Update, Delete (<strong>CRUD</strong>)</li></ul>
+    </div></div></div>
+  </div>
+
+  <h2 class="section-title mt-4">How the layers talk to each other</h2>
+  <ol>
+    <li>The user clicks a button or submits a form in the <strong>browser</strong>.</li>
+    <li>JavaScript sends an <strong>HTTP request</strong> (for example <code>POST /notes</code>) to the server.</li>
+    <li>The <strong>server</strong> checks the data is valid and asks the <strong>database</strong> to save or fetch it.</li>
+    <li>The database returns a result to the server.</li>
+    <li>The server sends an <strong>HTTP response</strong> (often JSON) back to the browser.</li>
+    <li>JavaScript updates the page so the user sees the result.</li>
+  </ol>
+  <pre class="code"><code>// What a front-end request looks like (conceptual example)
+fetch("/api/notes", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ text: "Buy milk" })
+})
+  .then(response =&gt; response.json())
+  .then(data =&gt; console.log("Server replied:", data));</code></pre>
+  <div class="explain-box"><h4>What this code means</h4>
+    <p class="mb-0"><code>fetch</code> sends a request to the server address <code>/api/notes</code>. <code>POST</code> means "please create something new". The note is converted into JSON text and sent in the <em>body</em>. When the server answers, <code>.then</code> runs and prints the reply.</p></div>
+
+  <h2 class="section-title mt-4">Other full stack ideas</h2>
+  <ul>
+    <li><strong>Dynamic vs static:</strong> a static page is the same for everybody; a dynamic page changes depending on data, the user or an action.</li>
+    <li><strong>Version control (Git):</strong> records every change to code so you can undo mistakes and collaborate.</li>
+    <li><strong>Hosting and deployment:</strong> putting the finished application on a server so the public can use it.</li>
+    <li><strong>Responsive design:</strong> one site that works on phones, tablets and desktops.</li>
+    <li><strong>Security basics:</strong> never trust user input, protect passwords, use HTTPS.</li>
+  </ul>
+
+  <h2 class="section-title mt-4">Demonstration</h2>
+  <div class="demo-link-box">
+    <p class="mb-2"><strong>Practical example: Full Stack Flow Simulator</strong></p>
+    <a class="btn btn-accent btn-lg" href="demos/fullstack-demo.html">View practical example</a>
+  </div>
+  <div class="explain-box"><h4>How the demo works</h4>
+    <p>The page has three boxes: <em>Browser</em>, <em>Server</em> and <em>Database</em>. When you type a note and press <strong>Send request</strong>, the demo animates each step and writes a log. Inside the page, a JavaScript function plays the role of the <em>server</em> (it validates the note) and the browser's <code>localStorage</code> plays the role of the <em>database</em>, so your notes survive a page refresh.</p>
+    <p class="mb-0"><strong>Honest note:</strong> a real full stack application would run the server on a separate machine. This demo is a safe, simplified simulation so the concept can be seen without installing anything.</p></div>
+</main>
+
+<footer><div class="container text-center">
+  <p class="mb-1">Utsav Dhakal &middot; Full Stack Developer &copy; <span id="year">2026</span></p>
+  <p class="mb-0 small"><a href="index.html">Back to portfolio</a></p>
+</div></footer>
+<script src="vendor/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
