@@ -1,86 +1,245 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>5. JavaScript | CET138 ePortfolio</title>
+  <meta name="description" content="Utsav Dhakal - Full Stack Development ePortfolio, University of Sunderland.">
+  <title>5. JavaScript | Utsav Dhakal</title>
+  <script>try{var t=localStorage.getItem("ud_theme");if(t){document.documentElement.setAttribute("data-bs-theme",t);}}catch(e){}</script>
+  
   <link rel="stylesheet" href="vendor/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/examples.css">
 </head>
 <body>
-<nav class="navbar navbar-expand-lg site-nav sticky-top">
-  <div class="container">
-    <a class="navbar-brand" href="index.html">CET138 ePortfolio</a>
-    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-    <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="full-stack.html">Full Stack</a></li><li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li><li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li><li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li><li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li><li class="nav-item"><a class="nav-link" href="index.html#contact">Contact Me</a></li></ul></div>
+<a class="skip-link" href="#content">Skip to content</a>
+<div id="progress"></div>
+
+<aside class="sidebar d-none d-lg-flex" aria-label="Main navigation">
+  <div class="side-profile"><img src="images/utsav-avatar.svg" alt="Portrait of Utsav Dhakal" width="104" height="104"><p class="name">Utsav Dhakal</p><div class="role">University of Sunderland<br>Full Stack Development</div></div>
+  <ul class="side-nav"><div class="nav-label">Overview</div><li><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a></li><li><a href="dashboard.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg><span>Dashboard</span></a></li><div class="nav-label">Portfolio sections</div><li><a href="full-stack.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg><span>Full Stack</span></a></li><li><a href="html.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg><span>HTML</span></a></li><li><a href="css.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.3A3.7 3.7 0 0 0 21 10.7C21 6.4 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15.5" cy="7.5" r="1"/></svg><span>CSS</span></a></li><li><a href="bootstrap.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M15 3v18"/></svg><span>Bootstrap</span></a></li><li><a href="javascript.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h8l-1 8 10-12h-8z"/></svg><span>JavaScript</span></a></li></ul>
+  <div class="side-foot">Utsav Dhakal<br>University of Sunderland</div>
+</aside>
+<div class="offcanvas offcanvas-start mobile-nav d-lg-none" tabindex="-1" id="mobileNav" aria-label="Menu">
+  <div class="offcanvas-header"><span class="text-white fw-bold" style="font-family:var(--serif)">Utsav Dhakal</span><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button></div>
+  <div class="offcanvas-body d-flex flex-column side-mobile">
+    <div class="side-profile mt-0"><img src="images/utsav-avatar.svg" alt="Portrait of Utsav Dhakal" width="104" height="104"><p class="name">Utsav Dhakal</p><div class="role">University of Sunderland<br>Full Stack Development</div></div>
+    <ul class="side-nav"><div class="nav-label">Overview</div><li><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a></li><li><a href="dashboard.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg><span>Dashboard</span></a></li><div class="nav-label">Portfolio sections</div><li><a href="full-stack.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg><span>Full Stack</span></a></li><li><a href="html.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg><span>HTML</span></a></li><li><a href="css.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.3A3.7 3.7 0 0 0 21 10.7C21 6.4 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15.5" cy="7.5" r="1"/></svg><span>CSS</span></a></li><li><a href="bootstrap.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M15 3v18"/></svg><span>Bootstrap</span></a></li><li><a href="javascript.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h8l-1 8 10-12h-8z"/></svg><span>JavaScript</span></a></li></ul>
   </div>
-</nav>
-<header class="page-header"><div class="container">
-  <h1>5. JavaScript</h1>
-  <p>The programming language that makes web pages interactive.</p>
-</div></header>
+</div>
+<div class="content-col">
+  <header class="topbar">
+    <button class="icon-btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNav" aria-controls="mobileNav" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <div class="crumb">Portfolio / <b>JavaScript</b></div>
+    <div class="ms-auto d-flex gap-2">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch light or dark theme" title="Switch theme"><span class="theme-moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="theme-sun"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+    </div>
+  </header>
+  <main id="content">
+<div class="page-wrap">
+  <header class="page-hero" data-no="5">
+    <div class="kicker">Section 5 of 5</div>
+    <h1>JavaScript</h1>
+    <p>The programming language of the browser: it makes pages react to users, change on the fly, remember data and talk to servers.</p>
+    <div class="mb-3"><span class="chip">Variables</span><span class="chip">Functions</span><span class="chip">DOM</span><span class="chip">Events</span><span class="chip">Arrays</span><span class="chip">localStorage</span></div>
+    <a href="#working-example" class="btn btn-gold">Go to the working example</a>
+  </header>
 
-<main class="container">
-  <h2 class="section-title">In simple words</h2>
-  <p>HTML gives structure and CSS gives style, but neither can <em>react</em>. JavaScript can: it responds to clicks, changes the page, remembers information, does calculations and talks to servers. It runs inside the browser.</p>
+  <div class="section-heading"><h2>Overview</h2></div>
+  <div class="row g-4">
+    <div class="col-lg-7 reveal"><div class="panel h-100">
+      <p>HTML gives structure and CSS gives style, but neither can <em>react</em>. JavaScript can: it responds to clicks and typing, changes what is on the page, does calculations, stores information and communicates with servers. It runs inside the browser, so no installation is needed.</p>
+      <p class="mb-0">On this portfolio JavaScript powers the dark-mode switch (and remembers it), the splash screen, the typing effect, the scroll animations, the copy buttons and every working example.</p>
+    </div></div>
+    <div class="col-lg-5 reveal"><div class="panel h-100">
+      <div class="kicker">The three jobs of JavaScript</div>
+      <ol class="mb-0">
+        <li><strong>Listen</strong> for events such as clicks and key presses</li>
+        <li><strong>Think</strong> using variables, conditions and functions</li>
+        <li><strong>Change</strong> the page through the DOM</li>
+      </ol>
+    </div></div>
+  </div>
 
-  <h2 class="section-title mt-4">Key concepts I have learned</h2>
-  <h3 class="h5">Variables, data types and operators</h3>
-  <pre class="code"><code>let name = "Sam";        // text (string)
+  <div class="section-heading"><h2>Key concepts</h2></div>
+  <div class="row g-4">
+    <div class="col-lg-6 reveal"><div class="concept">
+      <div class="tag">Basics</div><h3>Variables, types and operators</h3>
+      <div class="code-block"><pre><code>let name = "Utsav";      // text (string)
 const age = 21;          // number
-let isStudent = true;    // true/false (boolean)
-let total = age + 4;     // arithmetic</code></pre>
-  <div class="explain-box"><h4>Explanation</h4>
-    <p class="mb-0"><code>let</code> creates a variable that can change; <code>const</code> creates one that cannot be reassigned. Variables are named boxes that hold values.</p></div>
-
-  <h3 class="h5 mt-4">Functions</h3>
-  <pre class="code"><code>function greet(person) {
+let isStudent = true;    // true / false
+let total = age + 4;     // arithmetic</code></pre></div>
+      <p class="mb-0"><code>let</code> makes a variable that can change; <code>const</code> makes one that cannot be reassigned. Variables are named boxes that hold values.</p>
+    </div></div>
+    <div class="col-lg-6 reveal"><div class="concept">
+      <div class="tag">Reuse</div><h3>Functions</h3>
+      <div class="code-block"><pre><code>function greet(person) {
   return "Hello, " + person + "!";
 }
-console.log(greet("Sam"));   // Hello, Sam!</code></pre>
-  <div class="explain-box"><h4>Explanation</h4>
-    <p class="mb-0">A function is a reusable block of instructions. <code>person</code> is an input (parameter) and <code>return</code> gives back the result.</p></div>
-
-  <h3 class="h5 mt-4">Conditions and loops</h3>
-  <pre class="code"><code>for (let i = 1; i &lt;= 3; i++) {
+console.log(greet("Utsav")); // Hello, Utsav!</code></pre></div>
+      <p class="mb-0">A function is a reusable block of instructions. <code>person</code> is an input (parameter) and <code>return</code> sends back the result.</p>
+    </div></div>
+    <div class="col-lg-6 reveal"><div class="concept">
+      <div class="tag">Logic</div><h3>Conditions and loops</h3>
+      <div class="code-block"><pre><code>for (let i = 1; i &lt;= 3; i++) {
   if (i % 2 === 0) { console.log(i + " is even"); }
-  else { console.log(i + " is odd"); }
-}</code></pre>
-  <div class="explain-box"><h4>Explanation</h4>
-    <p class="mb-0"><code>for</code> repeats code. <code>if / else</code> chooses between two paths. <code>%</code> gives the remainder, so <code>i % 2 === 0</code> tests for an even number.</p></div>
-
-  <h3 class="h5 mt-4">Arrays and objects</h3>
-  <pre class="code"><code>const fruits = ["apple", "banana"];
-fruits.push("cherry");                 // add to the list
-const student = { name: "Sam", year: 3 };
-console.log(student.name);              // Sam</code></pre>
-
-  <h3 class="h5 mt-4">The DOM and events</h3>
-  <pre class="code"><code>const button = document.getElementById("hello");
+  else             { console.log(i + " is odd"); }
+}</code></pre></div>
+      <p class="mb-0"><code>for</code> repeats code; <code>if / else</code> chooses a path; <code>%</code> gives the remainder, so <code>i % 2 === 0</code> tests for an even number.</p>
+    </div></div>
+    <div class="col-lg-6 reveal"><div class="concept">
+      <div class="tag">Data</div><h3>Arrays and objects</h3>
+      <div class="code-block"><pre><code>const fruits = ["apple", "banana"];
+fruits.push("cherry");              // add to the list
+const student = { name: "Utsav", year: 1 };
+console.log(student.name);          // Utsav</code></pre></div>
+      <p class="mb-0">An array is an ordered list; an object groups related values under names. Together they model almost any data.</p>
+    </div></div>
+    <div class="col-lg-6 reveal"><div class="concept">
+      <div class="tag">Browser</div><h3>The DOM and events</h3>
+      <div class="code-block"><pre><code>const button = document.getElementById("hello");
 button.addEventListener("click", function () {
-  document.getElementById("message").textContent = "You clicked me!";
-});</code></pre>
-  <div class="explain-box"><h4>Explanation</h4>
-    <p class="mb-0">The <strong>DOM</strong> (Document Object Model) is the page represented as objects JavaScript can change. <code>getElementById</code> finds an element, <code>addEventListener</code> waits for an event such as a click, and <code>textContent</code> changes the text shown.</p></div>
-
-  <h3 class="h5 mt-4">Storing data in the browser</h3>
-  <p><code>localStorage.setItem("key", "value")</code> saves small pieces of data that remain after the page is closed. The to-do list in my demo uses this.</p>
-
-  <h2 class="section-title mt-4">Demonstration</h2>
-  <div class="demo-link-box">
-    <p class="mb-2"><strong>Practical example: JavaScript Mini Apps</strong></p>
-    <a class="btn btn-accent btn-lg" href="demos/javascript-demo.html">View practical example</a>
+  document.getElementById("message").textContent =
+    "You clicked me!";
+});</code></pre></div>
+      <p class="mb-0">The <strong>DOM</strong> is the page represented as objects JavaScript can change. <code>addEventListener</code> waits for an event; <code>textContent</code> changes the text shown.</p>
+    </div></div>
+    <div class="col-lg-6 reveal"><div class="concept">
+      <div class="tag">Memory</div><h3>localStorage and timers</h3>
+      <div class="code-block"><pre><code>localStorage.setItem("theme", "dark");
+const saved = localStorage.getItem("theme");
+setInterval(updateClock, 1000); // every second</code></pre></div>
+      <p class="mb-0"><code>localStorage</code> keeps small pieces of data after the page is closed (this site remembers your theme). <code>setInterval</code> repeats a function on a timer.</p>
+    </div></div>
   </div>
-  <div class="explain-box"><h4>How the demo works</h4>
-    <p class="mb-0">Six working mini applications: a <strong>click counter</strong> (variables and events), a <strong>to-do list</strong> (arrays, loops, DOM creation, localStorage), a <strong>calculator</strong> (functions and conditions), a <strong>number guessing game</strong> (random numbers and logic), a <strong>text tools</strong> panel (string methods) and a <strong>live clock</strong> (timers). The code for each is in <code>js/javascript-demo.js</code> with comments.</p></div>
-</main>
 
-<footer><div class="container text-center">
-  <p class="mb-1">Utsav Dhakal &middot; Full Stack Developer &copy; <span id="year">2026</span></p>
-  <p class="mb-0 small"><a href="index.html">Back to portfolio</a></p>
-</div></footer>
+  <div class="section-heading" id="working-example"><h2>Working example</h2></div>
+  <div class="example-shell reveal">
+    <div class="example-bar"><span class="dots"><span></span><span></span><span></span></span><strong>JavaScript mini applications</strong></div>
+    <div class="example-body">
+      <div class="row g-4">
+    <!-- 1 COUNTER -->
+    <div class="col-lg-6"><div class="card shadow-sm h-100"><div class="card-body">
+      <h2 class="h5">1. Click counter</h3>
+      <p class="text-muted small">Concepts: variable, event listener, changing text.</p>
+      <p class="display-4 text-center" id="countValue" aria-live="polite">0</p>
+      <div class="d-flex justify-content-center gap-2">
+        <button class="btn btn-danger" id="countDown">&minus; 1</button>
+        <button class="btn btn-secondary" id="countReset">Reset</button>
+        <button class="btn btn-success" id="countUp">+ 1</button>
+      </div>
+    </div></div></div>
+
+    <!-- 2 TODO -->
+    <div class="col-lg-6"><div class="card shadow-sm h-100"><div class="card-body">
+      <h2 class="h5">2. To-do list (saved in your browser)</h3>
+      <p class="text-muted small">Concepts: arrays, loops, creating elements, localStorage.</p>
+      <form id="todoForm" class="input-group mb-2">
+        <label for="todoInput" class="visually-hidden">New task</label>
+        <input type="text" id="todoInput" class="form-control" placeholder="Add a task" maxlength="80">
+        <button class="btn btn-accent" type="submit">Add</button>
+      </form>
+      <div id="todoMsg" class="small text-danger mb-2" role="alert"></div>
+      <ul class="list-group" id="todoList"></ul>
+      <p class="small mt-2 mb-0"><span id="todoCount">0</span> task(s) left</p>
+    </div></div></div>
+
+    <!-- 3 CALCULATOR -->
+    <div class="col-lg-6"><div class="card shadow-sm h-100"><div class="card-body">
+      <h2 class="h5">3. Calculator</h3>
+      <p class="text-muted small">Concepts: functions, switch/conditions, number conversion, error handling.</p>
+      <div class="row g-2 align-items-end">
+        <div class="col-4"><label for="calcA" class="form-label">Number 1</label><input type="number" id="calcA" class="form-control" value="12"></div>
+        <div class="col-4"><label for="calcOp" class="form-label">Operation</label>
+          <select id="calcOp" class="form-select"><option value="+">+ add</option><option value="-">&minus; subtract</option><option value="*">&times; multiply</option><option value="/">&divide; divide</option></select></div>
+        <div class="col-4"><label for="calcB" class="form-label">Number 2</label><input type="number" id="calcB" class="form-control" value="4"></div>
+      </div>
+      <button class="btn btn-primary mt-3" id="calcGo">Calculate</button>
+      <p class="h4 mt-3 mb-0" id="calcResult" aria-live="polite">Result: ?</p>
+    </div></div></div>
+
+    <!-- 4 GAME -->
+    <div class="col-lg-6"><div class="card shadow-sm h-100"><div class="card-body">
+      <h2 class="h5">4. Number guessing game</h3>
+      <p class="text-muted small">Concepts: random numbers, comparison, loops of play.</p>
+      <p>I am thinking of a number from 1 to 20.</p>
+      <form id="guessForm" class="input-group mb-2">
+        <label for="guessInput" class="visually-hidden">Your guess</label>
+        <input type="number" id="guessInput" class="form-control" min="1" max="20" placeholder="Your guess">
+        <button class="btn btn-accent" type="submit">Guess</button>
+        <button class="btn btn-outline-secondary" type="button" id="guessNew">New game</button>
+      </form>
+      <p class="fw-semibold mb-1" id="guessMsg" aria-live="polite">Make a guess!</p>
+      <p class="small mb-0">Attempts: <span id="guessCount">0</span></p>
+    </div></div></div>
+
+    <!-- 5 TEXT TOOLS -->
+    <div class="col-lg-6"><div class="card shadow-sm h-100"><div class="card-body">
+      <h2 class="h5">5. Text tools</h3>
+      <p class="text-muted small">Concepts: strings, string methods, arrays (split / reverse / join).</p>
+      <label for="textIn" class="form-label">Type some text</label>
+      <textarea id="textIn" class="form-control mb-2" rows="2">Full stack developers build everything</textarea>
+      <div class="d-flex flex-wrap gap-2 mb-2">
+        <button class="btn btn-sm btn-outline-dark" data-tool="upper">UPPERCASE</button>
+        <button class="btn btn-sm btn-outline-dark" data-tool="lower">lowercase</button>
+        <button class="btn btn-sm btn-outline-dark" data-tool="reverse">Reverse</button>
+        <button class="btn btn-sm btn-outline-dark" data-tool="count">Count words</button>
+        <button class="btn btn-sm btn-outline-dark" data-tool="palin">Palindrome?</button>
+      </div>
+      <p class="mb-0 fw-semibold" id="textOut" aria-live="polite">Output appears here.</p>
+    </div></div></div>
+
+    <!-- 6 CLOCK / THEME -->
+    <div class="col-lg-6"><div class="card shadow-sm h-100" id="clockCard"><div class="card-body">
+      <h2 class="h5">6. Live clock and colour theme</h3>
+      <p class="text-muted small">Concepts: Date object, setInterval timer, changing CSS classes.</p>
+      <p class="display-5 text-center" id="clock">--:--:--</p>
+      <p class="text-center mb-3" id="dateLine"></p>
+      <div class="text-center"><button class="btn btn-dark" id="themeBtn">Toggle dark card</button></div>
+    </div></div></div>
+  </div>
+    </div>
+  </div>
+  <div class="explain mt-4"><h4>How the working example works</h4>
+    <ol>
+      <li><strong>Click counter:</strong> a variable holds a number; each button&rsquo;s click event changes it and updates the text.</li>
+      <li><strong>To-do list:</strong> tasks are stored in an array of objects. A loop builds one list item per task, and the array is saved with <code>localStorage</code>, so tasks remain after a refresh.</li>
+      <li><strong>Calculator:</strong> one function takes two numbers and an operator and uses <code>switch</code> to choose the calculation. It checks for empty input and division by zero.</li>
+      <li><strong>Guessing game:</strong> <code>Math.random()</code> picks the secret number; comparisons decide the hint.</li>
+      <li><strong>Text tools:</strong> string methods (<code>toUpperCase</code>, <code>split</code>, <code>reverse</code>, <code>join</code>) transform the text.</li>
+      <li><strong>Live clock:</strong> <code>setInterval</code> runs a function every second; the button toggles CSS classes.</li>
+    </ol>
+    <p class="mb-0">All the code is in <code>js/javascript-example.js</code> with a comment on each section.</p>
+  </div>
+
+  <div class="section-heading"><h2>Key takeaways</h2></div>
+  <ul class="takeaways">
+    <li>JavaScript adds behaviour: it listens to events, runs logic and updates the DOM.</li>
+    <li>Functions, arrays and objects keep code organised and reusable.</li>
+    <li>Always check user input (empty values, wrong numbers) before using it.</li>
+    <li>Use <code>textContent</code>, not <code>innerHTML</code>, when showing user text, to avoid injecting unsafe HTML.</li>
+  </ul>
+
+  <nav class="pager" aria-label="Section navigation"><a href="bootstrap.html"><small>&larr; Previous</small>Bootstrap</a><a class="next" href="dashboard.html"><small>Next &rarr;</small>Dashboard</a></nav>
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <div class="row">
+        <div class="col-md-7">
+          <div class="f-name">Utsav Dhakal</div>
+          <p class="mt-2">Student at the University of Sunderland, learning full stack web development.</p>
+        </div>
+        <div class="col-md-5"><ul><li><a href="index.html">Home</a></li><li><a href="dashboard.html">Dashboard</a></li><li><a href="full-stack.html">Full stack</a></li><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="bootstrap.html">Bootstrap</a></li><li><a href="javascript.html">JavaScript</a></li></ul></div>
+      </div>
+      <div class="f-line">&copy; <span id="year">2026</span> Utsav Dhakal &middot; <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></div>
+    </div>
+  </footer>
+</div>
+<button id="toTop" class="icon-btn" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script src="vendor/bootstrap.bundle.min.js"></script>
 <script src="js/main.js"></script>
-
+<script src="js/javascript-example.js"></script>
 </body>
 </html>

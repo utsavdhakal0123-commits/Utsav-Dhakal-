@@ -1,100 +1,161 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Utsav Dhakal's Full Stack Developer portfolio, presenting knowledge of full stack development, HTML, CSS, Bootstrap and JavaScript.">
-  <title>Utsav Dhakal | Full Stack Developer</title>
+  <meta name="description" content="Utsav Dhakal - Full Stack Development ePortfolio, University of Sunderland.">
+  <title>Home | Utsav Dhakal</title>
+  <script>try{var t=localStorage.getItem("ud_theme");if(t){document.documentElement.setAttribute("data-bs-theme",t);}}catch(e){}</script>
+  <script>try{if(!sessionStorage.getItem("ud_splash")||location.search.indexOf("splash")>-1){document.documentElement.classList.add("splash-on");sessionStorage.setItem("ud_splash","1");}}catch(e){}</script>
   <link rel="stylesheet" href="vendor/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
+  
 </head>
-<body class="home-page">
-<div class="splash-screen" id="splash" role="status" aria-label="Opening Utsav Dhakal's portfolio">
-  <div class="splash-inner">
-    <span class="splash-monogram">UD</span>
-    <p class="splash-name">Utsav Dhakal</p>
-    <p class="splash-role">FULL STACK DEVELOPER</p>
-    <span class="splash-progress"><span></span></span>
-    <span class="splash-label">PORTFOLIO</span>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div id="progress"></div>
+<div class="splash" id="splash" role="presentation"><div class="splash-mono">UD</div><div class="splash-name">Utsav Dhakal</div><div class="splash-sub">Full Stack Development Portfolio</div><div class="splash-bar"><span></span></div><button class="splash-skip" id="splashSkip" type="button">Skip</button></div>
+<aside class="sidebar d-none d-lg-flex" aria-label="Main navigation">
+  <div class="side-profile"><img src="images/utsav-avatar.svg" alt="Portrait of Utsav Dhakal" width="104" height="104"><p class="name">Utsav Dhakal</p><div class="role">University of Sunderland<br>Full Stack Development</div></div>
+  <ul class="side-nav"><div class="nav-label">Overview</div><li><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a></li><li><a href="dashboard.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg><span>Dashboard</span></a></li><div class="nav-label">Portfolio sections</div><li><a href="full-stack.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg><span>Full Stack</span></a></li><li><a href="html.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg><span>HTML</span></a></li><li><a href="css.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.3A3.7 3.7 0 0 0 21 10.7C21 6.4 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15.5" cy="7.5" r="1"/></svg><span>CSS</span></a></li><li><a href="bootstrap.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M15 3v18"/></svg><span>Bootstrap</span></a></li><li><a href="javascript.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h8l-1 8 10-12h-8z"/></svg><span>JavaScript</span></a></li></ul>
+  <div class="side-foot">Utsav Dhakal<br>University of Sunderland</div>
+</aside>
+<div class="offcanvas offcanvas-start mobile-nav d-lg-none" tabindex="-1" id="mobileNav" aria-label="Menu">
+  <div class="offcanvas-header"><span class="text-white fw-bold" style="font-family:var(--serif)">Utsav Dhakal</span><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button></div>
+  <div class="offcanvas-body d-flex flex-column side-mobile">
+    <div class="side-profile mt-0"><img src="images/utsav-avatar.svg" alt="Portrait of Utsav Dhakal" width="104" height="104"><p class="name">Utsav Dhakal</p><div class="role">University of Sunderland<br>Full Stack Development</div></div>
+    <ul class="side-nav"><div class="nav-label">Overview</div><li><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a></li><li><a href="dashboard.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg><span>Dashboard</span></a></li><div class="nav-label">Portfolio sections</div><li><a href="full-stack.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg><span>Full Stack</span></a></li><li><a href="html.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg><span>HTML</span></a></li><li><a href="css.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.3A3.7 3.7 0 0 0 21 10.7C21 6.4 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15.5" cy="7.5" r="1"/></svg><span>CSS</span></a></li><li><a href="bootstrap.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M15 3v18"/></svg><span>Bootstrap</span></a></li><li><a href="javascript.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h8l-1 8 10-12h-8z"/></svg><span>JavaScript</span></a></li></ul>
   </div>
 </div>
-<nav class="navbar navbar-expand-lg site-nav sticky-top">
-  <div class="container">
-    <a class="navbar-brand" href="index.html"><span class="brand-mark">UD</span><span>Utsav Dhakal</span></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-    <div class="collapse navbar-collapse" id="mainNav">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="index.html">Overview</a></li>
-        <li class="nav-item"><a class="nav-link" href="full-stack.html">Full Stack</a></li>
-        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
-        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
-        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
-        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
-        <li class="nav-item"><a class="nav-link" href="#contact">Contact Me</a></li>
-      </ul>
+<div class="content-col">
+  <header class="topbar">
+    <button class="icon-btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNav" aria-controls="mobileNav" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <div class="crumb">Portfolio / <b>Home</b></div>
+    <div class="ms-auto d-flex gap-2">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch light or dark theme" title="Switch theme"><span class="theme-moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="theme-sun"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
     </div>
+  </header>
+  <main id="content">
+<div class="page-wrap">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <div class="eyebrow">ePortfolio &middot; University of Sunderland</div>
+        <h1 id="heroTitle">Hi, I&rsquo;m <span>Utsav Dhakal</span>.</h1>
+        <p class="lead">A Full Stack Development student at the University of Sunderland. This portfolio presents my understanding of the five core topics of CET138, each with clear explanations and a working example you can interact with.</p>
+        <p class="typed-line mb-4" aria-live="off">I&rsquo;m learning to build <span id="typed"></span><span class="cursor" aria-hidden="true"></span></p>
+        <a href="dashboard.html" class="btn btn-gold btn-lg me-2 mb-2">Open the dashboard</a>
+        <a href="#sections" class="btn btn-ghost btn-lg mb-2">Explore the sections</a>
+      </div>
+      <div class="col-lg-5">
+        <div class="hero-photo">
+          <div class="frame"><img src="images/utsav-dhakal.svg" alt="Portrait of Utsav Dhakal holding a laptop" width="720" height="960"></div>
+          <span class="float-badge b1">HTML</span>
+          <span class="float-badge b2">CSS</span>
+          <span class="float-badge b3">JavaScript</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AT A GLANCE ===== -->
+  <section class="mt-4" aria-label="Portfolio at a glance">
+    <div class="row g-3">
+      <div class="col-6 col-md-3 reveal"><div class="stat-tile"><div class="num" data-count="5">5</div><div class="lbl">Core topics covered</div></div></div>
+      <div class="col-6 col-md-3 reveal"><div class="stat-tile"><div class="num" data-count="5">5</div><div class="lbl">Working examples</div></div></div>
+      <div class="col-6 col-md-3 reveal"><div class="stat-tile"><div class="num" id="homeConcepts">&ndash;</div><div class="lbl">Concepts explained</div></div></div>
+      <div class="col-6 col-md-3 reveal"><div class="stat-tile"><div class="num">100%</div><div class="lbl">Responsive layout</div></div></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="mt-5" aria-labelledby="aboutTitle">
+    <div class="row g-4 align-items-stretch">
+      <div class="col-lg-7 reveal">
+        <div class="panel h-100">
+          <div class="kicker">Meet the developer</div>
+          <h2 id="aboutTitle" class="h1 mt-1">About me</h2>
+          <p>I&rsquo;m Utsav Dhakal, a student at the <strong>University of Sunderland</strong> studying <strong>CET138 Full Stack Development</strong>. I&rsquo;m building the skills that sit behind every modern web application: structuring content with HTML, designing with CSS and Bootstrap, adding behaviour with JavaScript, and understanding how the front end, back end and database work together.</p>
+          <p class="mb-0">This portfolio is my submission for Assignment 1. Each section explains a topic in my own words, shows annotated code, and includes a working example that demonstrates how it behaves in the browser.</p>
+        </div>
+      </div>
+      <div class="col-lg-5 reveal">
+        <div class="panel h-100">
+          <div class="kicker">What this site is built with</div>
+          <h2 class="h3 mt-1">The portfolio is itself a demonstration</h2>
+          <ul class="mb-0">
+            <li><strong>HTML5</strong> semantic layout and accessible forms</li>
+            <li><strong>CSS3</strong> variables, Grid, Flexbox, animation, dark mode</li>
+            <li><strong>Bootstrap 5</strong> grid, offcanvas menu, components</li>
+            <li><strong>JavaScript</strong> theme switch, splash screen, interactive examples</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTIONS ===== -->
+  <div class="section-heading" id="sections"><h2>Portfolio sections</h2></div>
+  <div class="row g-4">
+    <div class="col-md-6 col-xl-4 reveal"><a class="topic-card" href="full-stack.html">
+      <span class="no">1</span><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg></div>
+      <h3>What is Full Stack Development?</h3>
+      <p class="text-muted">Front end, back end and database, and how a request travels between them.</p>
+      <div class="mb-2"><span class="chip">Front end</span><span class="chip">Back end</span><span class="chip">HTTP</span><span class="chip">Database</span></div>
+      <span class="go">Read section &rarr;</span></a></div>
+    <div class="col-md-6 col-xl-4 reveal"><a class="topic-card" href="html.html">
+      <span class="no">2</span><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg></div>
+      <h3>HTML</h3>
+      <p class="text-muted">The structure of every web page: semantics, forms, tables and accessibility.</p>
+      <div class="mb-2"><span class="chip">Semantic tags</span><span class="chip">Forms</span><span class="chip">Tables</span></div>
+      <span class="go">Read section &rarr;</span></a></div>
+    <div class="col-md-6 col-xl-4 reveal"><a class="topic-card" href="css.html">
+      <span class="no">3</span><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.3A3.7 3.7 0 0 0 21 10.7C21 6.4 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15.5" cy="7.5" r="1"/></svg></div>
+      <h3>CSS</h3>
+      <p class="text-muted">Style and layout: box model, Flexbox, Grid, transitions and animation.</p>
+      <div class="mb-2"><span class="chip">Box model</span><span class="chip">Flexbox</span><span class="chip">Grid</span></div>
+      <span class="go">Read section &rarr;</span></a></div>
+    <div class="col-md-6 col-xl-4 reveal"><a class="topic-card" href="bootstrap.html">
+      <span class="no">4</span><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M15 3v18"/></svg></div>
+      <h3>Bootstrap Framework</h3>
+      <p class="text-muted">A responsive 12-column grid and ready-made components built from class names.</p>
+      <div class="mb-2"><span class="chip">Grid</span><span class="chip">Components</span><span class="chip">Utilities</span></div>
+      <span class="go">Read section &rarr;</span></a></div>
+    <div class="col-md-6 col-xl-4 reveal"><a class="topic-card" href="javascript.html">
+      <span class="no">5</span><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h8l-1 8 10-12h-8z"/></svg></div>
+      <h3>JavaScript</h3>
+      <p class="text-muted">Interactivity: variables, functions, the DOM, events and saved data.</p>
+      <div class="mb-2"><span class="chip">DOM</span><span class="chip">Events</span><span class="chip">Storage</span></div>
+      <span class="go">Read section &rarr;</span></a></div>
+    <div class="col-md-6 col-xl-4 reveal"><a class="topic-card" href="dashboard.html">
+      <span class="no">&#9733;</span><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg></div>
+      <h3>Dashboard</h3>
+      <p class="text-muted">An overview of everything in this portfolio: coverage, concepts, technologies.</p>
+      <div class="mb-2"><span class="chip">Overview</span><span class="chip">Charts</span></div>
+      <span class="go">Open dashboard &rarr;</span></a></div>
   </div>
-</nav>
-<main>
-  <section class="home-hero">
-    <div class="container">
-      <div class="hero-layout">
-        <div class="hero-copy">
-          <p class="eyebrow">PORTFOLIO <span></span> WEB DEVELOPMENT</p>
-          <h1>Utsav <span>Dhakal</span></h1>
-          <p class="hero-role">Full Stack Developer</p>
-          <p class="hero-university">University of Sunderland</p>
-          <div class="hero-rule"></div>
-          <p class="hero-intro">Welcome to my development portfolio. This work brings together my understanding of full stack development and the core technologies used to build modern websites: HTML, CSS, Bootstrap and JavaScript.</p>
-          <div class="hero-actions">
-            <a href="#portfolio" class="btn btn-dark btn-lg">Explore portfolio <span aria-hidden="true">&#8594;</span></a>
-            <a href="full-stack.html" class="text-link">Start with full stack</a>
-          </div>
-        </div>
-        <div class="hero-profile">
-          <div class="portrait-ring"><img src="images/profile-photo.jpg" class="profile-photo" alt="Portrait of Utsav Dhakal" width="1086" height="1448"></div>
-          <span class="portrait-caption">UTSAV DHAKAL</span>
-        </div>
-      </div>
-      <div class="hero-bottomline"><span>FULL STACK DEVELOPMENT</span><span>UNIVERSITY OF SUNDERLAND</span></div>
-    </div>
-  </section>
+</div>
+<script src="js/data.js"></script><script src="js/home.js"></script>
 
-  <section class="portfolio-overview" id="portfolio">
-    <div class="container">
-      <div class="overview-heading">
-        <div><p class="eyebrow">THE PORTFOLIO</p><h2>Areas of knowledge</h2></div>
-        <p class="overview-intro">Five connected areas that form the foundation of modern web development. Select a topic to explore its concepts, code examples and practical application.</p>
-      </div>
-      <div class="portfolio-grid">
-        <a class="portfolio-item" href="full-stack.html"><span class="item-number">01</span><span class="item-content"><strong>Full Stack Development</strong><small>Frontend, backend and data working together</small></span><span class="item-arrow">&#8599;</span></a>
-        <a class="portfolio-item" href="html.html"><span class="item-number">02</span><span class="item-content"><strong>HTML</strong><small>Page structure, semantic elements and forms</small></span><span class="item-arrow">&#8599;</span></a>
-        <a class="portfolio-item" href="css.html"><span class="item-number">03</span><span class="item-content"><strong>CSS</strong><small>Visual presentation, layout and responsiveness</small></span><span class="item-arrow">&#8599;</span></a>
-        <a class="portfolio-item" href="bootstrap.html"><span class="item-number">04</span><span class="item-content"><strong>Bootstrap Framework</strong><small>Responsive grids and reusable components</small></span><span class="item-arrow">&#8599;</span></a>
-        <a class="portfolio-item" href="javascript.html"><span class="item-number">05</span><span class="item-content"><strong>JavaScript</strong><small>Programming logic and interactive behaviour</small></span><span class="item-arrow">&#8599;</span></a>
-      </div>
-      <div class="portfolio-note"><span class="note-mark">i</span><p>This portfolio combines explanations with practical examples to demonstrate how each technology contributes to the development of a website.</p></div>
-    </div>
-  </section>
-
-  <section class="contact-section" id="contact">
-    <div class="container">
-      <div class="contact-panel">
-        <div class="contact-copy">
-          <p class="eyebrow">GET IN TOUCH</p>
-          <h2>Contact Me</h2>
-          <p>If you would like to connect, discuss my portfolio or get in touch about an opportunity, feel free to contact me.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <div class="row">
+        <div class="col-md-7">
+          <div class="f-name">Utsav Dhakal</div>
+          <p class="mt-2">Student at the University of Sunderland, learning full stack web development.</p>
         </div>
-        <div class="contact-details">
-          <a class="contact-method" href="https://github.com/utsavdhakal0123-commits" target="_blank" rel="noopener noreferrer"><span class="contact-label">GITHUB</span><strong>utsavdhakal0123-commits</strong><span class="contact-arrow" aria-hidden="true">&#8599;</span></a>
-          <a class="contact-method" href="mailto:Utsavdhakal0123@gmail.com"><span class="contact-label">EMAIL</span><strong>Utsavdhakal0123@gmail.com</strong><span class="contact-arrow" aria-hidden="true">&#8599;</span></a>
-        </div>
+        <div class="col-md-5"><ul><li><a href="index.html">Home</a></li><li><a href="dashboard.html">Dashboard</a></li><li><a href="full-stack.html">Full stack</a></li><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="bootstrap.html">Bootstrap</a></li><li><a href="javascript.html">JavaScript</a></li></ul></div>
       </div>
+      <div class="f-line">&copy; <span id="year">2026</span> Utsav Dhakal &middot; <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></div>
     </div>
-  </section>
-</main>
-<footer class="site-footer"><div class="container"><span>Utsav Dhakal</span><span>Full Stack Developer</span><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top &#8593;</a></div></footer>
+  </footer>
+</div>
+<button id="toTop" class="icon-btn" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script src="vendor/bootstrap.bundle.min.js"></script>
 <script src="js/main.js"></script>
+
 </body>
 </html>

@@ -1,86 +1,270 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>2. HTML | CET138 ePortfolio</title>
+  <meta name="description" content="Utsav Dhakal - Full Stack Development ePortfolio, University of Sunderland.">
+  <title>2. HTML | Utsav Dhakal</title>
+  <script>try{var t=localStorage.getItem("ud_theme");if(t){document.documentElement.setAttribute("data-bs-theme",t);}}catch(e){}</script>
+  
   <link rel="stylesheet" href="vendor/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/examples.css">
 </head>
 <body>
-<nav class="navbar navbar-expand-lg site-nav sticky-top">
-  <div class="container">
-    <a class="navbar-brand" href="index.html">CET138 ePortfolio</a>
-    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-    <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="full-stack.html">Full Stack</a></li><li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li><li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li><li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li><li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li><li class="nav-item"><a class="nav-link" href="index.html#contact">Contact Me</a></li></ul></div>
+<a class="skip-link" href="#content">Skip to content</a>
+<div id="progress"></div>
+
+<aside class="sidebar d-none d-lg-flex" aria-label="Main navigation">
+  <div class="side-profile"><img src="images/utsav-avatar.svg" alt="Portrait of Utsav Dhakal" width="104" height="104"><p class="name">Utsav Dhakal</p><div class="role">University of Sunderland<br>Full Stack Development</div></div>
+  <ul class="side-nav"><div class="nav-label">Overview</div><li><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a></li><li><a href="dashboard.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg><span>Dashboard</span></a></li><div class="nav-label">Portfolio sections</div><li><a href="full-stack.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg><span>Full Stack</span></a></li><li><a href="html.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg><span>HTML</span></a></li><li><a href="css.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.3A3.7 3.7 0 0 0 21 10.7C21 6.4 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15.5" cy="7.5" r="1"/></svg><span>CSS</span></a></li><li><a href="bootstrap.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M15 3v18"/></svg><span>Bootstrap</span></a></li><li><a href="javascript.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h8l-1 8 10-12h-8z"/></svg><span>JavaScript</span></a></li></ul>
+  <div class="side-foot">Utsav Dhakal<br>University of Sunderland</div>
+</aside>
+<div class="offcanvas offcanvas-start mobile-nav d-lg-none" tabindex="-1" id="mobileNav" aria-label="Menu">
+  <div class="offcanvas-header"><span class="text-white fw-bold" style="font-family:var(--serif)">Utsav Dhakal</span><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button></div>
+  <div class="offcanvas-body d-flex flex-column side-mobile">
+    <div class="side-profile mt-0"><img src="images/utsav-avatar.svg" alt="Portrait of Utsav Dhakal" width="104" height="104"><p class="name">Utsav Dhakal</p><div class="role">University of Sunderland<br>Full Stack Development</div></div>
+    <ul class="side-nav"><div class="nav-label">Overview</div><li><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a></li><li><a href="dashboard.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg><span>Dashboard</span></a></li><div class="nav-label">Portfolio sections</div><li><a href="full-stack.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg><span>Full Stack</span></a></li><li><a href="html.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg><span>HTML</span></a></li><li><a href="css.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.3A3.7 3.7 0 0 0 21 10.7C21 6.4 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15.5" cy="7.5" r="1"/></svg><span>CSS</span></a></li><li><a href="bootstrap.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M15 3v18"/></svg><span>Bootstrap</span></a></li><li><a href="javascript.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h8l-1 8 10-12h-8z"/></svg><span>JavaScript</span></a></li></ul>
   </div>
-</nav>
-<header class="page-header"><div class="container">
-  <h1>2. HTML</h1>
-  <p>HyperText Markup Language: the skeleton of every web page.</p>
-</div></header>
+</div>
+<div class="content-col">
+  <header class="topbar">
+    <button class="icon-btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNav" aria-controls="mobileNav" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <div class="crumb">Portfolio / <b>HTML</b></div>
+    <div class="ms-auto d-flex gap-2">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch light or dark theme" title="Switch theme"><span class="theme-moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="theme-sun"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+    </div>
+  </header>
+  <main id="content">
+<div class="page-wrap">
+  <header class="page-hero" data-no="2">
+    <div class="kicker">Section 2 of 5</div>
+    <h1>HTML</h1>
+    <p>HyperText Markup Language: the structure and meaning of every web page, from headings and links to forms and accessible, semantic layouts.</p>
+    <div class="mb-3"><span class="chip">Semantic tags</span><span class="chip">Forms</span><span class="chip">Validation</span><span class="chip">Tables</span><span class="chip">Accessibility</span></div>
+    <a href="#working-example" class="btn btn-gold">Go to the working example</a>
+  </header>
 
-<main class="container">
-  <h2 class="section-title">In simple words</h2>
-  <p>HTML uses <strong>tags</strong> to tell the browser what each piece of content <em>is</em>: a heading, a paragraph, a link, an image, a form. Tags usually come in pairs: an opening tag <code>&lt;p&gt;</code> and a closing tag <code>&lt;/p&gt;</code>. Tags can have <strong>attributes</strong> that add extra information, such as <code>href</code> on a link.</p>
+  <div class="section-heading"><h2>Overview</h2></div>
+  <div class="row g-4">
+    <div class="col-lg-7 reveal"><div class="panel h-100">
+      <p>HTML uses <strong>tags</strong> to tell the browser what each piece of content <em>is</em>: a heading, a paragraph, a link, an image, a form. Most tags come in pairs: an opening tag <code>&lt;p&gt;</code> and a closing tag <code>&lt;/p&gt;</code>. Tags can carry <strong>attributes</strong> that add information, such as <code>href</code> on a link.</p>
+      <p class="mb-0">HTML describes <em>meaning and structure</em>, not appearance. Appearance is the job of CSS. Choosing the right tag matters for accessibility, for search engines and for keeping code maintainable.</p>
+    </div></div>
+    <div class="col-lg-5 reveal"><div class="panel h-100">
+      <div class="kicker">Good practice I follow</div>
+      <ul class="mb-0">
+        <li>One <code>&lt;h1&gt;</code> per page, headings in order</li>
+        <li>Semantic tags instead of generic <code>&lt;div&gt;</code> where possible</li>
+        <li>Every image has <code>alt</code> text, every input has a <code>&lt;label&gt;</code></li>
+        <li>Valid, indented, readable markup</li>
+      </ul>
+    </div></div>
+  </div>
 
-  <h2 class="section-title mt-4">The basic page skeleton</h2>
-  <pre class="code"><code>&lt;!DOCTYPE html&gt;
+  <div class="section-heading"><h2>The page skeleton</h2></div>
+  <div class="row g-4">
+    <div class="col-lg-6 reveal">
+      <div class="code-block"><span class="file-tag">HTML</span><pre><code>&lt;!DOCTYPE html&gt;
 &lt;html lang="en"&gt;
 &lt;head&gt;
   &lt;meta charset="UTF-8"&gt;
-  &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+  &lt;meta name="viewport"
+        content="width=device-width, initial-scale=1"&gt;
   &lt;title&gt;My Page&lt;/title&gt;
 &lt;/head&gt;
 &lt;body&gt;
-  &lt;h1&gt;Hello, world&lt;/h1&gt;
-  &lt;p&gt;This is a paragraph.&lt;/p&gt;
+  &lt;header&gt;&lt;nav&gt;...&lt;/nav&gt;&lt;/header&gt;
+  &lt;main&gt;
+    &lt;h1&gt;Hello, world&lt;/h1&gt;
+    &lt;p&gt;This is a paragraph.&lt;/p&gt;
+  &lt;/main&gt;
+  &lt;footer&gt;...&lt;/footer&gt;
 &lt;/body&gt;
-&lt;/html&gt;</code></pre>
-  <div class="explain-box"><h4>Explanation</h4>
-    <p class="mb-0"><code>&lt;!DOCTYPE html&gt;</code> says "this is modern HTML". <code>&lt;head&gt;</code> holds information <em>about</em> the page (title, character set, mobile settings) that is not displayed. <code>&lt;body&gt;</code> holds everything the visitor sees.</p></div>
-
-  <h2 class="section-title mt-4">Key concepts I have learned</h2>
-  <div class="table-responsive">
-  <table class="table table-striped bg-white">
-    <thead class="table-dark"><tr><th>Concept</th><th>Example</th><th>What it does</th></tr></thead>
-    <tbody>
-      <tr><td>Headings</td><td><code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code></td><td>Titles in order of importance; one <code>h1</code> per page.</td></tr>
-      <tr><td>Text</td><td><code>&lt;p&gt; &lt;strong&gt; &lt;em&gt;</code></td><td>Paragraphs, bold importance, emphasis.</td></tr>
-      <tr><td>Links</td><td><code>&lt;a href="page.html"&gt;</code></td><td>Navigate to another page.</td></tr>
-      <tr><td>Images</td><td><code>&lt;img src="a.png" alt="description"&gt;</code></td><td>Show a picture; <code>alt</code> helps screen readers.</td></tr>
-      <tr><td>Lists</td><td><code>&lt;ul&gt; &lt;ol&gt; &lt;li&gt;</code></td><td>Bulleted and numbered lists.</td></tr>
-      <tr><td>Tables</td><td><code>&lt;table&gt; &lt;tr&gt; &lt;td&gt;</code></td><td>Tabular data in rows and columns.</td></tr>
-      <tr><td>Forms</td><td><code>&lt;form&gt; &lt;input&gt; &lt;select&gt;</code></td><td>Collect information from the user.</td></tr>
-      <tr><td>Semantic tags</td><td><code>&lt;header&gt; &lt;nav&gt; &lt;main&gt; &lt;section&gt; &lt;footer&gt;</code></td><td>Give meaning to page regions; better for accessibility and search engines.</td></tr>
-    </tbody>
-  </table>
+&lt;/html&gt;</code></pre></div>
+    </div>
+    <div class="col-lg-6 reveal">
+      <div class="explain"><h4>Explanation</h4>
+        <ul>
+          <li><code>&lt;!DOCTYPE html&gt;</code> tells the browser this is modern HTML5.</li>
+          <li><code>lang="en"</code> helps screen readers pronounce text correctly.</li>
+          <li><code>&lt;head&gt;</code> holds information <em>about</em> the page that is not shown: character set, mobile settings and the title.</li>
+          <li>The <code>viewport</code> meta tag is what makes responsive design work on phones.</li>
+          <li><code>&lt;body&gt;</code> holds everything the visitor sees, organised with semantic regions.</li>
+        </ul>
+      </div>
+    </div>
   </div>
 
-  <h2 class="section-title mt-4">Example: a form with built-in validation</h2>
-  <pre class="code"><code>&lt;form&gt;
+  <div class="section-heading"><h2>Key concepts</h2></div>
+  <div class="table-responsive reveal">
+    <table class="table table-surface align-middle">
+      <thead><tr><th>Concept</th><th>Example</th><th>What it does</th></tr></thead>
+      <tbody>
+        <tr><td>Headings &amp; text</td><td><code>&lt;h1&gt;&ndash;&lt;h6&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code></td><td>Titles in order of importance, paragraphs, bold importance and emphasis.</td></tr>
+        <tr><td>Links</td><td><code>&lt;a href="page.html"&gt;</code></td><td>Navigate to another page or section.</td></tr>
+        <tr><td>Images</td><td><code>&lt;img src="a.png" alt="description"&gt;</code></td><td>Shows a picture; <code>alt</code> text helps screen readers.</td></tr>
+        <tr><td>Lists</td><td><code>&lt;ul&gt;</code> <code>&lt;ol&gt;</code> <code>&lt;li&gt;</code> <code>&lt;dl&gt;</code></td><td>Bulleted, numbered and description lists.</td></tr>
+        <tr><td>Tables</td><td><code>&lt;table&gt;</code> <code>&lt;thead&gt;</code> <code>&lt;th scope&gt;</code></td><td>Tabular data with correct header relationships.</td></tr>
+        <tr><td>Forms</td><td><code>&lt;form&gt;</code> <code>&lt;input&gt;</code> <code>&lt;select&gt;</code> <code>&lt;textarea&gt;</code></td><td>Collect information from the user.</td></tr>
+        <tr><td>Validation</td><td><code>required</code> <code>minlength</code> <code>min</code> <code>max</code> <code>type="email"</code></td><td>The browser checks input before sending.</td></tr>
+        <tr><td>Semantic elements</td><td><code>&lt;header&gt;</code> <code>&lt;nav&gt;</code> <code>&lt;main&gt;</code> <code>&lt;section&gt;</code> <code>&lt;footer&gt;</code></td><td>Give meaning to page regions.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-heading"><h2>Code walkthrough: an accessible form</h2></div>
+  <div class="row g-4">
+    <div class="col-lg-6 reveal">
+      <div class="code-block"><span class="file-tag">HTML</span><pre><code>&lt;form&gt;
   &lt;label for="email"&gt;Email&lt;/label&gt;
-  &lt;input type="email" id="email" name="email" required&gt;
-  &lt;input type="submit" value="Send"&gt;
-&lt;/form&gt;</code></pre>
-  <div class="explain-box"><h4>Explanation</h4>
-    <p class="mb-0"><code>type="email"</code> makes the browser check the text looks like an email address. <code>required</code> stops the form being sent when the box is empty. The <code>for</code> on the label matches the <code>id</code> on the input so clicking the label selects the box, which helps accessibility.</p></div>
+  &lt;input type="email" id="email"
+         name="email" required&gt;
 
-  <h2 class="section-title mt-4">Demonstration</h2>
-  <div class="demo-link-box">
-    <p class="mb-2"><strong>Practical example: HTML Elements Showcase</strong></p>
-    <a class="btn btn-accent btn-lg" href="demos/html-demo.html">View practical example</a>
+  &lt;label for="age"&gt;Age (16-99)&lt;/label&gt;
+  &lt;input type="number" id="age"
+         min="16" max="99"&gt;
+
+  &lt;button type="submit"&gt;Send&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    </div>
+    <div class="col-lg-6 reveal">
+      <div class="explain"><h4>Explanation</h4>
+        <ul>
+          <li><code>type="email"</code> makes the browser check the text looks like an address.</li>
+          <li><code>required</code> stops the form being sent when the box is empty.</li>
+          <li><code>min</code> and <code>max</code> restrict a number to a range.</li>
+          <li>The label&rsquo;s <code>for</code> matches the input&rsquo;s <code>id</code>, so clicking the label focuses the box and screen readers announce it.</li>
+        </ul>
+      </div>
+    </div>
   </div>
-  <div class="explain-box"><h4>How the demo works</h4>
-    <p class="mb-0">The demo page is written in <em>pure HTML</em> to show headings, text formatting, links, an inline SVG image, ordered and unordered lists, a table, semantic layout tags, and a registration form using many input types (text, email, password, number, date, radio, checkbox, select, range, textarea). Try pressing <strong>Submit</strong> with empty or wrong values: the browser's built-in HTML validation blocks the form and shows messages, with no JavaScript needed for the checking.</p></div>
-</main>
 
-<footer><div class="container text-center">
-  <p class="mb-1">Utsav Dhakal &middot; Full Stack Developer &copy; <span id="year">2026</span></p>
-  <p class="mb-0 small"><a href="index.html">Back to portfolio</a></p>
-</div></footer>
+  <div class="section-heading" id="working-example"><h2>Working example</h2></div>
+  <div class="example-shell reveal">
+    <div class="example-bar"><span class="dots"><span></span><span></span><span></span></span><strong>HTML elements and form validation</strong></div>
+    <div class="example-body">
+      <h3 class="ex-title">1. Headings and text</h3>
+<h4>Heading level 4</h4>
+<h5>Heading level 5</h5>
+<h6>Heading level 6</h6>
+<p>A paragraph with <strong>bold (strong)</strong>, <em>italic (emphasis)</em>, <mark>highlighted</mark>, <small>small</small>, H<sub>2</sub>O (subscript), x<sup>2</sup> (superscript) and <code>inline code</code>. This is a <a href="index.html">link to the home page</a>.</p>
+<blockquote class="blockquote border-start border-4 ps-3"><p class="mb-0">A blockquote marks a quotation from another source.</p></blockquote>
+
+<h3 class="ex-title">2. Lists</h3>
+<div class="row">
+  <div class="col-md-4"><h4 class="h6">Unordered</h4><ul><li>HTML</li><li>CSS<ul><li>Flexbox</li><li>Grid</li></ul></li><li>JavaScript</li></ul></div>
+  <div class="col-md-4"><h4 class="h6">Ordered</h4><ol><li>Write HTML</li><li>Add CSS</li><li>Add JavaScript</li></ol></div>
+  <div class="col-md-4"><h4 class="h6">Description</h4><dl><dt>HTML</dt><dd>Structure</dd><dt>CSS</dt><dd>Style</dd></dl></div>
+</div>
+
+<h3 class="ex-title">3. Image with a text description</h3>
+<figure>
+  <svg width="260" height="120" viewBox="0 0 260 120" role="img" aria-label="A teal square, a gold circle and a navy triangle">
+    <rect x="10" y="20" width="80" height="80" fill="#1aa5a0"/>
+    <circle cx="130" cy="60" r="40" fill="#e3a72f"/>
+    <polygon points="170,100 215,20 250,100" fill="#13244a"/>
+  </svg>
+  <figcaption class="small muted">Figure 1: <code>&lt;figure&gt;</code> and <code>&lt;figcaption&gt;</code> group an image with its caption; <code>aria-label</code> works like alt text.</figcaption>
+</figure>
+
+<h3 class="ex-title">4. Table</h3>
+<div class="table-responsive">
+<table class="table table-bordered align-middle">
+  <caption>Layers of a web application</caption>
+  <thead><tr><th scope="col">Layer</th><th scope="col">Technology</th><th scope="col">Job</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Front end</th><td>HTML, CSS, JavaScript</td><td>What the user sees</td></tr>
+    <tr><th scope="row">Back end</th><td>Node.js, PHP, Python</td><td>Business logic</td></tr>
+    <tr><th scope="row">Database</th><td>MySQL, MongoDB</td><td>Stores data</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h3 class="ex-title">5. Form with built-in validation</h3>
+<p class="muted">Press <strong>Register</strong> with empty or wrong values. The browser checks the rules written as HTML attributes.</p>
+<form id="regForm" class="card p-4">
+  <fieldset>
+    <legend class="h5">Student registration</legend>
+    <div class="row g-3">
+      <div class="col-md-6"><label for="fullname" class="form-label">Full name (required, min 3 letters)</label>
+        <input class="form-control" type="text" id="fullname" name="fullname" required minlength="3" placeholder="e.g. Sam Rai"></div>
+      <div class="col-md-6"><label for="email" class="form-label">Email (required)</label>
+        <input class="form-control" type="email" id="email" name="email" required placeholder="name@example.com"></div>
+      <div class="col-md-6"><label for="password" class="form-label">Password (min 8 characters)</label>
+        <input class="form-control" type="password" id="password" name="password" required minlength="8"></div>
+      <div class="col-md-6"><label for="age" class="form-label">Age (16 to 99)</label>
+        <input class="form-control" type="number" id="age" name="age" min="16" max="99" required></div>
+      <div class="col-md-6"><label for="dob" class="form-label">Start date</label>
+        <input class="form-control" type="date" id="dob" name="dob"></div>
+      <div class="col-md-6"><label for="course" class="form-label">Course</label>
+        <select class="form-select" id="course" name="course" required>
+          <option value="">-- choose --</option><option>Computing</option><option>Cyber Security</option><option>Data Science</option>
+        </select></div>
+      <div class="col-md-6"><span class="form-label d-block">Study mode</span>
+        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="mode" id="m1" value="full" checked><label class="form-check-label" for="m1">Full-time</label></div>
+        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="mode" id="m2" value="part"><label class="form-check-label" for="m2">Part-time</label></div></div>
+      <div class="col-md-6"><label for="rating" class="form-label">Confidence in HTML (1-10)</label>
+        <input class="form-range" type="range" id="rating" name="rating" min="1" max="10" value="5"></div>
+      <div class="col-12"><label for="about" class="form-label">About you</label>
+        <textarea class="form-control" id="about" name="about" rows="3" maxlength="200"></textarea></div>
+      <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="agree" required><label class="form-check-label" for="agree">I agree to the terms (required)</label></div></div>
+    </div>
+    <button class="btn btn-accent mt-3" type="submit">Register</button>
+    <button class="btn btn-outline-secondary mt-3" type="reset">Reset</button>
+  </fieldset>
+</form>
+<div id="formResult" class="alert alert-success mt-3 d-none" role="status"></div>
+
+<h3 class="ex-title">6. Semantic page layout</h3>
+<div class="code-block"><pre><code>&lt;header&gt;  site title and logo   &lt;/header&gt;
+&lt;nav&gt;     menu links            &lt;/nav&gt;
+&lt;main&gt;
+  &lt;section&gt; &lt;article&gt; ... &lt;/article&gt; &lt;/section&gt;
+  &lt;aside&gt;   related links        &lt;/aside&gt;
+&lt;/main&gt;
+&lt;footer&gt;  copyright             &lt;/footer&gt;</code></pre></div>
+<p class="mb-0">This very site is built with <code>aside</code> (sidebar), <code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code> and <code>footer</code>.</p>
+
+    </div>
+  </div>
+  <div class="explain mt-4"><h4>How the working example works</h4>
+    <ol>
+      <li>Every block above is written in <em>plain HTML</em>: headings, text formatting, lists, an inline SVG image with a text description, a table with proper headers, and a registration form.</li>
+      <li>In the form, press <strong>Register</strong> with empty or wrong values. The browser stops the submission and shows messages. This validation comes <em>only</em> from HTML attributes (<code>required</code>, <code>minlength</code>, <code>min</code>/<code>max</code>, <code>type="email"</code>); no JavaScript does the checking.</li>
+      <li>Once every rule passes, a few lines in <code>js/html-example.js</code> show the success message instead of reloading the page.</li>
+      <li>Each field has a <code>&lt;label for&gt;</code> linked to its input&rsquo;s <code>id</code>, so the form can be used with a screen reader or by clicking the label.</li>
+    </ol>
+  </div>
+
+  <div class="section-heading"><h2>Key takeaways</h2></div>
+  <ul class="takeaways">
+    <li>HTML gives content structure and meaning; CSS and JavaScript build on top of it.</li>
+    <li>Semantic elements make pages easier to navigate for people using assistive technology and for search engines.</li>
+    <li>HTML5 attributes provide useful first-line form validation without any code.</li>
+    <li>Server-side validation is still essential, because browser checks can be bypassed.</li>
+  </ul>
+
+  <nav class="pager" aria-label="Section navigation"><a href="full-stack.html"><small>&larr; Previous</small>Full Stack</a><a class="next" href="css.html"><small>Next &rarr;</small>CSS</a></nav>
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <div class="row">
+        <div class="col-md-7">
+          <div class="f-name">Utsav Dhakal</div>
+          <p class="mt-2">Student at the University of Sunderland, learning full stack web development.</p>
+        </div>
+        <div class="col-md-5"><ul><li><a href="index.html">Home</a></li><li><a href="dashboard.html">Dashboard</a></li><li><a href="full-stack.html">Full stack</a></li><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="bootstrap.html">Bootstrap</a></li><li><a href="javascript.html">JavaScript</a></li></ul></div>
+      </div>
+      <div class="f-line">&copy; <span id="year">2026</span> Utsav Dhakal &middot; <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></div>
+    </div>
+  </footer>
+</div>
+<button id="toTop" class="icon-btn" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script src="vendor/bootstrap.bundle.min.js"></script>
 <script src="js/main.js"></script>
-
+<script src="js/html-example.js"></script>
 </body>
 </html>

@@ -1,116 +1,147 @@
 # Beginner's Guide to Your ePortfolio
 
-Read this before you submit. It explains everything in plain English so you can answer your lecturer's questions.
+Read this before you submit. It explains the project in plain English so you can answer your lecturer's questions with confidence.
 
 ---
 
 ## 1. What is this project?
 
-It is a small website (a "portfolio") with 12 pages. It shows five topics from your module: Full Stack Development, HTML, CSS, Bootstrap and JavaScript. Each topic has:
+A website (an "ePortfolio") with 7 pages. It shows the five topics your assignment asks for. Each topic page has:
 
-- an **explanation page** (what it is, with code examples explained simply), and
-- a **demo page** (something you can click and try).
+- a **simple explanation** of the topic,
+- **code examples** with a plain-English explanation of what each line does,
+- a **Working example** you can click and test, with a box called "How the working example works" (your assignment asks for exactly this),
+- **Key takeaways** that summarise what you learned.
+
+Extra pages: a **Home** page (with a splash screen when it first opens) and a **Dashboard** that summarises the whole portfolio.
 
 ## 2. How to open it
 
-1. Find the ZIP file and **extract** it (Windows: right-click the file, choose *Extract All*. Mac: double-click the ZIP).
-2. Open the new folder `CET138-ePortfolio`.
-3. Double-click **`index.html`**. Your browser opens the website. You do not need to install anything or use a terminal.
+1. Find the ZIP file and **extract** it (Windows: right-click, *Extract All*. Mac: double-click).
+2. Open the folder and double-click **`index.html`**.
+3. Your browser opens the site. You do not need to install anything or use a terminal.
 
-If it opens in a text editor instead, right-click `index.html` and choose *Open with* and then Chrome, Edge or Firefox.
+If it opens in a text editor instead, right-click `index.html`, choose *Open with*, then Chrome, Edge, Safari or Firefox.
 
-## 3. What each folder and file does
+**Live version:** once it is on GitHub Pages, the same site opens from a web address (see section 8).
 
-| Item | What it is |
+## 3. What each file does
+
+| File / folder | What it is |
 |---|---|
-| `index.html` | The home page, with cards linking to each section. |
-| `full-stack.html`, `html.html`, `css.html`, `bootstrap.html`, `javascript.html` | One explanation page for each of the five required sections. |
-| `demos/` folder | The five practical example pages. |
-| `css/style.css` | My own CSS: the colours, spacing, hero banner, cards. |
-| `js/main.js` | JavaScript shared by all pages (footer year, highlights the menu link). |
-| `js/*-demo.js` | The JavaScript that powers each demo (one file per demo). |
-| `vendor/` folder | Bootstrap, a free library made by other people. It is included so the site works without internet. |
-| `README.md` | Short instructions. |
+| `index.html` | Home page: splash screen, your photo, about me, section cards. |
+| `dashboard.html` | Dashboard: numbers, bar chart, progress checklist, concept search. |
+| `full-stack.html`, `html.html`, `css.html`, `bootstrap.html`, `javascript.html` | The five required sections. |
+| `css/style.css` | **Your own CSS**: colours, sidebar, splash screen, dark mode, animations. |
+| `css/examples.css` | CSS used only inside the working examples. |
+| `js/main.js` | JavaScript for the whole site: theme switch, splash screen, typing effect, scroll animations, copy buttons. |
+| `js/data.js` | A list of the concepts in each section. The Home and Dashboard pages read it. |
+| `js/dashboard.js`, `js/home.js` | Scripts for those two pages. |
+| `js/fullstack-example.js`, `html-example.js`, `css-example.js`, `bootstrap-example.js`, `javascript-example.js` | One script for each working example. |
+| `images/` | Your photos (stored as .svg files so they work everywhere). |
+| `vendor/` | Bootstrap, a free library made by other people, included so the site works offline. |
+| `README.md` | Short project description. |
 | `BEGINNER-GUIDE.md` | This guide. |
 
-**How the files connect:** each `.html` page has lines near the top and bottom such as `<link rel="stylesheet" href="css/style.css">` and `<script src="js/main.js"></script>`. These lines tell the browser to load the CSS and JavaScript files. Links like `<a href="html.html">` take you to other pages.
+**How the files connect:** each page has lines like `<link rel="stylesheet" href="css/style.css">` and `<script src="js/main.js"></script>`. These tell the browser to load the CSS and JavaScript files. Links like `<a href="html.html">` go to other pages.
 
-## 4. The simplest explanation of the three languages
+## 4. The simple version of each technology
 
-- **HTML** = the skeleton (what is on the page: headings, text, buttons, forms).
-- **CSS** = the clothes (colours, fonts, spacing, layout).
-- **JavaScript** = the muscles (what happens when you click, type or wait).
+- **HTML** = the skeleton (what is on the page).
+- **CSS** = the clothes (colours, spacing, layout).
+- **JavaScript** = the muscles (what happens when you click or type).
 - **Bootstrap** = a ready-made wardrobe of CSS and JavaScript so you do not start from nothing.
-- **Full stack** = knowing the front end (browser), back end (server) and database.
+- **Full stack** = knowing the front end (browser), the back end (server) and the database.
 
-## 5. How to find and test every demo
+## 5. What is special about the website
 
-Open the site, then use the buttons on each section page (or open the files inside `demos/`).
+- **Splash screen:** a short animated welcome when the home page first opens. Press *Skip* or Escape to close it. It shows once per browser tab session. To see it again, open `index.html?splash` or open the site in a new tab.
+- **Dark / light mode:** the moon button at the top right. It remembers your choice.
+- **Responsive:** on a phone the sidebar becomes a menu button. Resize the window to see it adapt.
+- **Dashboard:** counts concepts, shows a bar chart, has a progress checklist that saves your ticks, and a search box for all concepts.
+- **Accessibility:** skip link, keyboard focus outlines, labelled form fields, text alternatives for images, and reduced motion for people who prefer it.
 
-### Demo 1: Full Stack Flow (`demos/fullstack-demo.html`)
-- Type a note, press **Send request**. Watch Browser, Server and Database boxes light up one by one and read the log on the right.
+## 6. How to test every working example
+
+Open each section page and scroll to **Working example** (or press the gold button at the top of the page).
+
+### Section 1: Full Stack (`full-stack.html`)
 - Press **Send request** with the box empty: the server rejects it (status 400).
-- Refresh the page: your notes are still there (saved in your browser).
-- **Say to your lecturer:** "This simulates how a browser sends a request to a server, which validates it and stores it in a database. The server and database are simulated in JavaScript, because a real server would need separate hosting."
+- Type a note and press **Send request**: watch the Browser, Server and Database boxes light up in order (status 201).
+- Refresh the page: your note is still there. Press **Clear database** to remove notes.
+- **Say:** "This simulates how a browser sends a request to a server, which validates it and saves it in a database. The server and database are simulated in JavaScript, because a real server needs separate hosting."
 
-### Demo 2: HTML (`demos/html-demo.html`)
-- Scroll through the headings, lists, table, image and semantic layout.
-- In the registration form press **Register** with the boxes empty. The browser shows error messages. Then fill it in correctly and press **Register**: a green success message appears.
-- **Say:** "The validation is done by HTML attributes such as `required`, `minlength` and `type="email"`."
+### Section 2: HTML (`html.html`)
+- Press **Register** with empty boxes: the browser shows validation messages.
+- Fill the form correctly and press **Register**: a green success message appears.
+- **Say:** "The checking is done by HTML attributes such as `required`, `minlength` and `type="email"`, with no JavaScript."
 
-### Demo 3: CSS (`demos/css-demo.html`)
-- Move the sliders under *Box model* and watch the box and the CSS code change.
-- Change the three Flexbox drop-downs.
-- Move the Grid slider to change the number of columns.
-- Hover over the *Hover me* card, and press **Start animation**.
-- **Say:** "The sliders change CSS properties live to show how padding, margin, flexbox and grid work."
+### Section 3: CSS (`css.html`)
+- Move the sliders to change padding, border, margin and radius; change the Flexbox drop-downs; change the Grid columns; hover over the card; start the animation; move the hue slider (CSS variables); make the window narrower than 700 px (media query).
+- **Say:** "Each control changes a CSS property live and the code beneath it updates to show exactly what CSS is applied."
 
-### Demo 4: Bootstrap (`demos/bootstrap-demo.html`)
-- Make the browser window narrower and wider: the four coloured boxes change from 4 columns to 2 to 1.
-- Click **Open modal**, **Show toast**, hover the tooltip button, move through the carousel, open the accordion, dismiss alerts, submit the form.
-- **Say:** "These components are Bootstrap classes and `data-bs-*` attributes. I did not have to write the CSS for them."
+### Section 4: Bootstrap (`bootstrap.html`)
+- Make the window narrower and wider: the four coloured boxes go from 4 columns to 2 to 1.
+- Open the modal, show the toast, hover the tooltip, use the carousel and accordion, dismiss alerts, submit the form.
+- **Say:** "These are Bootstrap classes and `data-bs-*` attributes. I did not write the CSS for them."
 
-### Demo 5: JavaScript (`demos/javascript-demo.html`)
-- **Counter:** press +1, -1, Reset.
-- **To-do list:** add tasks, click a task to cross it out, delete it, refresh (tasks stay).
-- **Calculator:** try 12 / 4, then 5 / 0 (shows an error message).
-- **Guessing game:** guess a number 1-20 and follow the hints.
-- **Text tools:** try the buttons; test "Madam" for the palindrome check.
-- **Clock:** watch it tick; press the theme button.
-- **Say:** "Each mini app uses variables, functions, events and the DOM. The to-do list also uses arrays, loops and localStorage."
+### Section 5: JavaScript (`javascript.html`)
+- **Counter:** +1, -1, Reset.
+- **To-do list:** add tasks, click one to cross it out, delete one, refresh (tasks stay).
+- **Calculator:** try 12 / 4 and then 5 / 0 (shows an error message).
+- **Guessing game:** guess 1-20 and follow the hints.
+- **Text tools:** try the buttons, and test "Madam" with *Palindrome?*.
+- **Clock:** watch it tick; toggle the card colour.
 
-## 6. If your lecturer asks questions
+## 7. If your lecturer asks questions
 
 | Question | Simple answer |
 |---|---|
-| What is full stack development? | Building all parts of a web app: front end the user sees, back end server logic, and the database. |
-| What is the difference between HTML, CSS and JavaScript? | Structure, style, behaviour. |
-| Why did you use Bootstrap? | It saves time with a tested responsive grid and ready components; it works on all screen sizes. |
+| What is full stack development? | Building all parts of a web app: the front end the user sees, the back end server logic, and the database. |
+| HTML vs CSS vs JavaScript? | Structure, style, behaviour. |
+| Why did you use Bootstrap? | It gives a tested responsive grid and ready components, so I could build faster and the site works on all screen sizes. I added my own CSS on top for the custom look. |
 | What is a responsive website? | One that adapts its layout to the screen size (phone, tablet, desktop). |
 | What is the DOM? | The page as a tree of objects that JavaScript can read and change. |
-| What is an event listener? | Code that waits for something (like a click) and then runs a function. |
-| What is localStorage? | Small storage in the browser that survives closing the page. |
+| What is an event listener? | Code that waits for something, such as a click, and then runs a function. |
+| What is localStorage? | Small storage inside the browser that survives closing the page. This site uses it for dark mode, the to-do list and the dashboard checklist. |
 | What is a media query? | A CSS rule that applies only at certain screen sizes. |
+| What are CSS variables? | Values defined once (like a colour) and reused everywhere; changing one changes the whole site, which is how dark mode works. |
 | What is semantic HTML? | Using tags like `header`, `nav`, `main`, `footer` that describe the meaning of content. |
-| Is the server in your full stack demo real? | No. It is a simulation in JavaScript, to show the concept without needing hosting. |
+| Is the server in your full stack example real? | No. It is a simulation in JavaScript to show the concept; a real one would run on a separate server. |
+| What external code did you use? | Bootstrap 5.3.3 (free, MIT licence). The rest was written for this assignment. |
 
-## 7. Before you submit (checklist)
+## 8. Putting the site online with GitHub Pages
+
+Your GitHub repository is `Utsav-Dhakal-` (github.com/utsavdhakal0123-commits/Utsav-Dhakal-).
+
+**Step A: upload the files**
+
+1. Extract the ZIP. Open the extracted folder so you can see `index.html`, `css`, `js`, `images` and `vendor` inside it.
+2. Open your repository on github.com, click **Add file**, then **Upload files**.
+3. Select **everything inside the folder** (Ctrl+A on Windows, Cmd+A on Mac) and drag it into the GitHub page. Dragging the folders keeps `css`, `js`, `images` and `vendor` together. Do not upload the ZIP itself, and do not upload the outer folder: `index.html` must sit at the top level of the repository.
+4. Wait until every file has finished uploading, then click **Commit changes**.
+
+**Step B: switch on the live site**
+
+1. In the repository, click **Settings**, then **Pages**.
+2. Under *Build and deployment*, choose **Deploy from a branch**, pick branch **main** and folder **/ (root)**, then **Save**.
+3. Wait one to two minutes. The live address will be:
+   `https://utsavdhakal0123-commits.github.io/Utsav-Dhakal-/`
+
+The assignment says to submit a **ZIP file**, so submit the ZIP on Canvas as well. The GitHub link is a bonus.
+
+## 9. Before you submit (checklist)
 
 - [ ] Extract the ZIP on your own computer and open `index.html` to confirm it works.
-- [ ] Click through all five demos once.
-- [ ] Read each explanation page so you can talk about it.
-- [ ] Check your university's rules on using AI tools and referencing, and follow them. If AI assistance must be declared, declare it.
-- [ ] Add your name and student number if your university requires it (see below).
-- [ ] Submit the ZIP file on Canvas before the deadline.
+- [ ] Click through all five working examples once.
+- [ ] Read each section page so you can talk about it in your own words.
+- [ ] Check your university's rules on AI tools and public repositories, and declare AI assistance if required.
+- [ ] Check the Canvas page for the deadline and the late-submission rules.
+- [ ] Submit the ZIP file on Canvas.
 
-### Adding your name (optional, easy)
-1. Right-click `index.html`, choose *Open with* then Notepad (Windows) or TextEdit (Mac).
-2. Find the line starting with `<p class="lead mb-4">`.
-3. Type your name and student number on a new line just above it, wrapped like this: `<p>Student: Your Name, ID 12345</p>`
-4. Save the file and refresh the page in your browser.
+## 10. Troubleshooting
 
-## 8. Troubleshooting
-
-- **Page looks plain / unstyled:** you opened a page after moving it out of the folder. Keep all folders together.
-- **Buttons do nothing:** make sure you extracted the ZIP and did not open files from inside the ZIP preview.
-- **Notes or tasks disappear:** private/incognito windows clear browser storage when closed; this is normal.
+- **Page looks plain or unstyled:** the folders were separated. Keep every file and folder together.
+- **Buttons do nothing:** extract the ZIP first. Do not open files from inside the ZIP preview.
+- **Notes, tasks or ticks disappear:** private/incognito windows clear browser storage when closed. This is normal.
+- **Splash screen does not show:** it only shows once per tab. Open `index.html?splash` to see it again.
